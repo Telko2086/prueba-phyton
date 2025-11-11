@@ -59,12 +59,23 @@ Branch 'main' set up to track remote branch 'main' from 'origin'.
 
 ### Parte A: Crear Token en PyPI
 
-1. Abre: https://pypi.org/manage/account/tokens/
-2. Haz clic en: **Create token**
-3. **Name:** `GitHub Actions`
-4. **Scope:** Selecciona `Entire account`
-5. Haz clic en: **Create token**
-6. **📌 COPIA EL TOKEN COMPLETO** (solo aparecerá una vez)
+1. **Primero, inicia sesión en PyPI:**
+   - Abre: https://pypi.org/
+   - Haz clic en tu perfil (arriba a la derecha) → **Account settings**
+   - O directo: https://pypi.org/account/
+
+2. En tu cuenta, busca la sección **API tokens** o **Tokens**
+
+3. Haz clic en: **Add API token**
+
+4. **Name:** `GitHub Actions`
+
+5. **Scope:** Selecciona `Entire account` (para poder publicar a cualquier paquete)
+
+6. Haz clic en: **Create token**
+
+7. **📌 COPIA EL TOKEN COMPLETO** (solo aparecerá una vez - no podrás verlo de nuevo)
+   - Se parece a: `pypi-AgEIcHyQIJA...` (texto largo)
 
 ### Parte B: Añadir Token a GitHub Secrets
 
@@ -183,7 +194,7 @@ gh auth login
 git push origin main  # Luego intenta
 ```
 
-### GitHub Actions workflow falla
+### "GitHub Actions workflow falla"
 
 1. Ve a: **Actions** → último workflow
 2. Busca el error en los logs
@@ -191,6 +202,7 @@ git push origin main  # Luego intenta
    - PYPI_API_TOKEN no existe en Secrets
    - Token expirado o inválido
    - Formato de token incorrecto
+   - **Token con formato incorrecto:** Debe empezar con `pypi-`
 
 ### Paquete no aparece en PyPI
 
