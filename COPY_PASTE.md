@@ -83,8 +83,14 @@ Branch 'main' set up to track remote branch 'main' from 'origin'.
 2. Ve a: **Settings** → **Secrets and variables** → **Actions**
 3. Haz clic en: **New repository secret**
 4. **Name:** `PYPI_API_TOKEN`
-5. **Secret:** Pega el token que copiaste
+5. **Secret:** Pega el token que copiaste de PyPI (la cadena que empieza con `pypi-`)
 6. Haz clic en: **Add secret**
+
+**⚠️ IMPORTANTE - Cómo funciona el token:**
+- No necesitas contraseña de PyPI
+- El token **reemplaza** la contraseña
+- Cuando GitHub Actions publica, usa este token automáticamente
+- Nunca pongas tu contraseña real de PyPI aquí
 
 **✅ Listo. Ya puedes cerrar esa pestaña.**
 
@@ -286,6 +292,7 @@ Marca conforme completes cada paso:
 
 - **DEPLOY_STEPS.md** — versión larga de esto
 - **GITHUB_SETUP.md** — guía detallada paso a paso
+- **AUTENTICACION_PYPI.md** — ¿Qué es un token? ¿Cómo funciona? Explicación completa
 - **README.md** — descripción del proyecto
 - **QUICKSTART.md** — ejemplos de uso
 - **PUBLISHING.md** — guía para publicar nuevas versiones
