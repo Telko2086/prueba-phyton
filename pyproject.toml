@@ -1,0 +1,48 @@
+[project]
+name = "prueba-python"
+version = "0.1.0"
+description = "Proyecto de ejemplo creado por el asistente"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Tu Nombre", email = "tu.email@example.com"}
+]
+license = "MIT"
+keywords = ["example", "python", "demo"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "flake8>=5.0",
+    "isort>=5.0",
+    "mypy>=1.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/tu-usuario/prueba-python"
+Repository = "https://github.com/tu-usuario/prueba-python.git"
+Issues = "https://github.com/tu-usuario/prueba-python/issues"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["prueba_python"]
+
+[tool.setuptools.package-dir]
+"" = "src"
+
+[tool.black]
+line-length = 88
+target-version = ["py38", "py39", "py310", "py311", "py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 88
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
